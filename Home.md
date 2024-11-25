@@ -50,6 +50,27 @@ sudo udevadm trigger
 To control the rover, ensure PS4 controller is connected to laptop. Use L1 + Left joystick or R1 + Left joystick to move rover.
 
 ## ROSbag
+[Rosbag](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Recording-And-Playing-Back-Data/Recording-And-Playing-Back-Data.html) can be used to save data on a ros2 topic. These bag files can then be converted to .csv files using ros2bag_convert, which needs to be installed:
+```
+sudo pip install git+https://github.com/fishros/ros2bag_convert.git
+https://github.com/fishros/ros2bag_convert.git
+cd ros2bag_convert
+python3 setup.py bdist_wheel
+sudo pip install dist/ros2bag_convert-0.1.0-py3-none-any.whl
+mkdir bag_files
+``` 
+
+To save data, run:
+```
+ros2 bag record -o ~/ros2bag_convert/bag_files/[FILENAME] [TOPIC_1] [TOPIC_2]
+```
+
+To convert bag files, run:
+```
+cd ~/ros2bag_convert/bag_files/[FILENAME]
+ros2bag-convert [FILENAME].db3
+```
+
 
 
 ## Scripts
