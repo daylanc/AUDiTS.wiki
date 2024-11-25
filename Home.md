@@ -95,9 +95,8 @@ In RViz, do the following to enable satellite map:
 4. Zoom: 19
 
 ## Scripts
-
-### Waypoint Navigation
-
-### Target Tracking
-
-### Path Following
+Custom python scrips were written to accomplish the following simple navigation techniques. Please refer to each wiki page for explanations on what each scrip does and details on how to properly execute each script.
+- GPS Target
+- Waypoint Navigation
+- Target Tracking
+- Path Following
