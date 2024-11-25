@@ -14,10 +14,10 @@ All sensors were attached to a [sensor_arch_300](https://docs.clearpathrobotics.
 Custom worlds can be used by adding the .world files to [/world](https://github.com/daylanc/clearpath_simulator/tree/c795aa54184b1e19c6a407190ebe6b19e6fa3ad1/clearpath_gz/worlds) folder and launched by adding ```world:=custom_world``` parameter to launch command
 
 For this project, a [gazebo topic was bridged to ROS2](https://github.com/daylanc/clearpath_simulator/blob/c795aa54184b1e19c6a407190ebe6b19e6fa3ad1/clearpath_gz/launch/gz_sim.launch.py#L121) to obtain the "ground truth" position of the UGV in real time. 
-List all active gazebo topics: ```ign topic -l```
-Show gazebo message type: ```ign topic -i --topic <gazebo_topic>```
-Echo gazebo topic: ```ign topic -e -t <gazebo_topic>```
-ROS2 bridged topic: ```ros2 topic echo **INSERT ROS TOPIC**```
+- List all active gazebo topics: ```ign topic -l```
+- Show gazebo message type: ```ign topic -i --topic <gazebo_topic>```
+- Echo gazebo topic: ```ign topic -e -t <gazebo_topic>```
+- ROS2 bridged topic: ```ros2 topic echo **INSERT ROS TOPIC**```
 
 ## PS4 Controller setup
 
