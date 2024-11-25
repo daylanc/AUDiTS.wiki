@@ -28,6 +28,8 @@ For this project, a [gazebo topic was bridged to ROS2](https://github.com/daylan
 </include>
 ```
 
+[Actors](https://gazebosim.org/docs/fortress/actors/), moving person animation, can be added to the simulation by including actor and path waypoints to the world.sdf file (example: [empty_world.sdf](https://github.com/daylanc/clearpath_simulator/blob/c795aa54184b1e19c6a407190ebe6b19e6fa3ad1/clearpath_gz/worlds/empty_world.sdf))
+
 ## PS4 Controller setup
 
 
