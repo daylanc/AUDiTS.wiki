@@ -4,7 +4,10 @@ This wiki contains the instructions for running different scripts as well as mod
 ## Clearpath Robotics Husky Setup
 Different UGV platforms from Clearpath Robotics can be simulated. For this project, the Husky (A200) platform was used along with an IMU, GPS, and Depth camera. The platform, attachments, and sensors can be modified in the robot.yaml (**<ins>ADD ROBOT.YAML FILE LINK</ins>**) file. Here's a [list](https://docs.clearpathrobotics.com/docs/ros/#terminology) of the supported UGV platforms and supported sensors.
 
-This project used a [Microstrain IMU](https://docs.clearpathrobotics.com/docs/ros/config/yaml/sensors/imu/), [Garmin 18X GPS](https://docs.clearpathrobotics.com/docs/ros/config/yaml/sensors/gps/#garmin-18x), and [Intel Realsense Depth Camera](https://docs.clearpathrobotics.com/docs/ros/config/yaml/sensors/cameras/#intel-realsense)
+This project used the following simulated sensors:
+- [Microstrain IMU](https://docs.clearpathrobotics.com/docs/ros/config/yaml/sensors/imu/)
+- [Garmin 18X GPS](https://docs.clearpathrobotics.com/docs/ros/config/yaml/sensors/gps/#garmin-18x)
+- [Intel Realsense Depth Camera](https://docs.clearpathrobotics.com/docs/ros/config/yaml/sensors/cameras/#intel-realsense)
 
 All sensors were attached to a [sensor_arch_300](https://docs.clearpathrobotics.com/docs/ros/config/yaml/platform/attachments/a200/#sensor-arch-300)
 
