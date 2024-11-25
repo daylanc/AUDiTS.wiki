@@ -19,6 +19,15 @@ For this project, a [gazebo topic was bridged to ROS2](https://github.com/daylan
 - Echo gazebo topic: ```ign topic -e -t <gazebo_topic>```
 - ROS2 bridged topic: ```ros2 topic echo **INSERT ROS TOPIC**```
 
+[Models](https://gazebosim.org/docs/latest/sdf_worlds/#adding-models) from the [Gazebo Fuel website](https://app.gazebosim.org/fuel) can be added to the simulation by including the uri link to the world.sdf file
+```
+<include>
+    <name>Coke0</name>
+    <pose>0 0 0 0 0 0</pose>
+    <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Coke</uri>
+</include>
+```
+
 ## PS4 Controller setup
 
 
