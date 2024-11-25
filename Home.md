@@ -97,6 +97,6 @@ In RViz, do the following to enable satellite map:
 ## Scripts
 Custom python scrips were written to accomplish the following simple navigation techniques. Please refer to each wiki page for explanations on what each scrip does and details on how to properly execute each script.
 ### - [GPS Target](https://github.com/daylanc/AUDiTS/wiki/GPS-Target#details)
-### - [Waypoint Navigation]()
+### - [Waypoint Navigation](https://github.com/daylanc/AUDiTS/wiki/Waypoint-Navigation)
 ### - [Target Tracking]()
 ### - [Path Following]()
