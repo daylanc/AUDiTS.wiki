@@ -71,7 +71,28 @@ cd ~/ros2bag_convert/bag_files/[FILENAME]
 ros2bag-convert [FILENAME].db3
 ```
 
+## PlotJugger
+[PlotJuggler](https://github.com/facontidavide/PlotJuggler) can be used to visualize data on a ros2 topic in real time. To install:
+```
+sudo snap install plotjuggler
+```
 
+To launch plotjuggler, run the following from a terminal window:
+```
+plotjuggler
+```
+
+## RViz Satellite Map
+A [satellite map plugin](https://github.com/nobleo/rviz_satellite) can be installed to enable a satellite image of your rover's location in RViz. To install:
+```
+sudo apt install ros-humble-rviz-satellite
+```
+
+In RViz, do the following to enable satellite map:
+1. Add -> AerialMap
+2. Topic: /a200_0000/sensors/gps_0/fix
+3. Object URI: https://tile.openstreetmap.org/{z}/{x}/{y}.png
+4. Zoom: 19
 
 ## Scripts
 
