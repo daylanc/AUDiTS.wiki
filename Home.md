@@ -13,6 +13,14 @@ All sensors were attached to a [sensor_arch_300](https://docs.clearpathrobotics.
 
 [PS4](https://docs.clearpathrobotics.com/docs/ros/config/yaml/platform/controller/#joystick-controller) controller was enabled for control
 
+After modifying robot.yaml file, run the following to build the platform:
+```
+ros2 run clearpath_generator_common generate_bash -s ~/clearpath
+source ~/clearpath/setup.bash
+cd ~/clearpath_ws
+colcon build
+```
+
 ## Gazebo Simulator setup
 Custom worlds can be used by adding the .world files to [/world](https://github.com/daylanc/clearpath_simulator/tree/c795aa54184b1e19c6a407190ebe6b19e6fa3ad1/clearpath_gz/worlds) folder and launched by adding ```world:=custom_world``` parameter to launch command
 
@@ -32,6 +40,13 @@ For this project, a [gazebo topic was bridged to ROS2](https://github.com/daylan
 ```
 
 [Actors](https://gazebosim.org/docs/fortress/actors/), moving person animation, can be added to the simulation by including actor and path waypoints to the world.sdf file (example: [empty_world.sdf](https://github.com/daylanc/clearpath_simulator/blob/c795aa54184b1e19c6a407190ebe6b19e6fa3ad1/clearpath_gz/worlds/empty_world.sdf))
+
+After modifying world.sdf file, run the following to build the simulation environment:
+```
+cd ~/clearpath_ws
+colcon build
+```
+
 
 ## PS4 Controller setup
 A [PS4 controller](https://docs.clearpathrobotics.com/docs/ros/config/yaml/platform/controller/#joystick-controller) can be added to the robot.yaml file to enable control via a physical joystick. To connect:
@@ -99,7 +114,7 @@ In RViz, do the following to enable satellite map:
 
 ## Scripts
 Custom python scrips were written to accomplish the following simple navigation techniques. Please refer to each wiki page for explanations on what each scrip does and details on how to properly execute each script.
-### - [GPS Target](https://github.com/daylanc/AUDiTS/wiki/GPS-Target#details)
-### - [Waypoint Navigation](https://github.com/daylanc/AUDiTS/wiki/Waypoint-Navigation)
-### - [Target Tracking]()
-### - [Path Following]()
+#### - [GPS Target](https://github.com/daylanc/AUDiTS/wiki/GPS-Target#details)
+#### - [Waypoint Navigation](https://github.com/daylanc/AUDiTS/wiki/Waypoint-Navigation)
+#### - [Target Tracking]()
+#### - [Path Following]()
