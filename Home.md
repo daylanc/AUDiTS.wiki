@@ -11,7 +11,7 @@ All sensors were attached to a [sensor_arch_300](https://docs.clearpathrobotics.
 [PS4](https://docs.clearpathrobotics.com/docs/ros/config/yaml/platform/controller/#joystick-controller) controller was enabled for control
 
 ## Gazebo Simulator setup
-Custom worlds can be used by adding the .world files to [/world](https://github.com/daylanc/clearpath_simulator/tree/c795aa54184b1e19c6a407190ebe6b19e6fa3ad1/clearpath_gz/worlds) folder
+Custom worlds can be used by adding the .world files to [/world](https://github.com/daylanc/clearpath_simulator/tree/c795aa54184b1e19c6a407190ebe6b19e6fa3ad1/clearpath_gz/worlds) folder and launched by adding ```world:=custom_world``` parameter to launch command
 
 ## PS4 Controller setup
 
