@@ -6,6 +6,10 @@ Different UGV platforms from Clearpath Robotics can be simulated. For this proje
 
 This project used a [Microstrain IMU](https://docs.clearpathrobotics.com/docs/ros/config/yaml/sensors/imu/), [Garmin 18X GPS](https://docs.clearpathrobotics.com/docs/ros/config/yaml/sensors/gps/#garmin-18x), and [Intel Realsense Depth Camera](https://docs.clearpathrobotics.com/docs/ros/config/yaml/sensors/cameras/#intel-realsense)
 
+All sensors were attached to a [sensor_arch_300](https://docs.clearpathrobotics.com/docs/ros/config/yaml/platform/attachments/a200/#sensor-arch-300)
+
+[PS4](https://docs.clearpathrobotics.com/docs/ros/config/yaml/platform/controller/#joystick-controller) controller was enabled for control
+
 ## Gazebo Simulator setup
 
 
