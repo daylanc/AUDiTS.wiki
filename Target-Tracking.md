@@ -20,6 +20,11 @@ gedit ~/.bashrc
 export PATH="$HOME/.local/bin:$PATH"
 source ~/.bashrc
 ```
+Due to file size, the ```yolov8n.pt``` file needs to be manually downloaded from the [Ultralytics website](https://github.com/ultralytics/assets/releases/download/v8.2.0/yolov8n.pt) and moved to a ```/yolov8_models``` folder in the ```/clearpath_ws``` directory.
+```
+cp /path/to/yolov8n.pt ~/clearpath_ws/yolov8_models 
+```
+
 
 ### [target_detection.py](https://github.com/daylanc/clearpath_simulator/blob/c795aa54184b1e19c6a407190ebe6b19e6fa3ad1/clearpath_gz/src/clearpath_gz/target_detection.py) 
 This script opens a display window of the real-time RGB video feed and marks objects detected with a bounding box, label, and confidence level. Add objects/models into your custom world and manually move the rover around to observe the detections. 
