@@ -28,7 +28,7 @@ For this project, a [gazebo topic was bridged to ROS2](https://github.com/daylan
 - List all active gazebo topics: ```ign topic -l```
 - Show gazebo message type: ```ign topic -i --topic <gazebo_topic>```
 - Echo gazebo topic: ```ign topic -e -t <gazebo_topic>```
-- ROS2 bridged topic: ```ros2 topic echo **INSERT ROS TOPIC**```
+- ROS2 bridged topic: ```ros2 topic echo /model/a200_0000/robot/pose```
 
 [Models](https://gazebosim.org/docs/latest/sdf_worlds/#adding-models) from the [Gazebo Fuel website](https://app.gazebosim.org/fuel) can be added to the simulation by including the uri link to the world.sdf file
 ```
