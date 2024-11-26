@@ -1,6 +1,6 @@
 ### Waypoint Navigation
 ```
-ros2 launch clearpath_gz simulation.launch.py world:=waypoint_world # La Conga Go-Kart Race Track World
+ros2 launch clearpath_gz simulation.launch.py world:=waypoint_world
 ros2 run clearpath_gz gps_target_race_track.py
 ros2 run clearpath_gz waypoint_navigation.py
 ```
