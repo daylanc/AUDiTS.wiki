@@ -16,9 +16,10 @@ ros2 run clearpath_gz gps_target_racetrack.py
 ros2 run clearpath_gz waypoint_navigation.py
 ```
 
-- To verify the script is running properly, look for ```waypoint_nav_controller``` node and data being published on the ```/a200_0000/cmd_vel``` topic:
+- To verify the script is running properly, look for ```waypoint_nav_controller``` node and data being published on ```/mors/gps_target``` and ```/a200_0000/cmd_vel``` topics:
 ```
 ros2 node list
+ros2 topic echo /mors/gps_target
 ros2 topic echo /a200_0000/cmd_vel
 ```
 
