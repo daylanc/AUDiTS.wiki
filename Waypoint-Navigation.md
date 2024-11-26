@@ -10,8 +10,9 @@ This script publishes to the following topic:
 
 GPS targets are converted to Gazebo X and Y positions. Current X and Y positions of the UGV are obtained from the ```/model/a200_0000/robot/pose``` topic. X and Y distance errors are calculated and a simple P controller is used to reduce the error to 0.
 
-- To execute waypoint navigation, first run ```gps_target.py``` or ```gps_target_racetrack.py```. Then, in another terminal run ```waypoint_navigation.py```:
+- To execute waypoint navigation, first launch the simulation with ```world:=waypoint_world```, then run ```gps_target.py``` or ```gps_target_racetrack.py``` in a second terminal. Finally, in a third terminal run ```waypoint_navigation.py```:
 ```
+ros2 launch clearpath_gz simulation.launch.py world:=waypoint_world
 ros2 run clearpath_gz gps_target_racetrack.py
 ros2 run clearpath_gz waypoint_navigation.py
 ```
